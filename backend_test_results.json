@@ -1,0 +1,215 @@
+{
+  "summary": {
+    "total_tests": 34,
+    "passed_tests": 33,
+    "failed_tests": 1,
+    "success_rate": 97.05882352941177
+  },
+  "test_results": [
+    {
+      "test_name": "User Registration",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.172864"
+    },
+    {
+      "test_name": "User Registration for Login Test",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.435150"
+    },
+    {
+      "test_name": "User Login",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.697761"
+    },
+    {
+      "test_name": "Get User Profile",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.737652"
+    },
+    {
+      "test_name": "Get Full Menu",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.777073"
+    },
+    {
+      "test_name": "Menu Items Count",
+      "success": true,
+      "details": "Found 17 menu items",
+      "timestamp": "2025-10-16T17:57:18.777756"
+    },
+    {
+      "test_name": "Get Menu - Appetizers",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.817136"
+    },
+    {
+      "test_name": "Menu appetizers Count",
+      "success": true,
+      "details": "Found 4 items",
+      "timestamp": "2025-10-16T17:57:18.817795"
+    },
+    {
+      "test_name": "Get Menu - Mains",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.855618"
+    },
+    {
+      "test_name": "Menu mains Count",
+      "success": true,
+      "details": "Found 6 items",
+      "timestamp": "2025-10-16T17:57:18.856375"
+    },
+    {
+      "test_name": "Get Menu - Desserts",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.896972"
+    },
+    {
+      "test_name": "Menu desserts Count",
+      "success": true,
+      "details": "Found 3 items",
+      "timestamp": "2025-10-16T17:57:18.897645"
+    },
+    {
+      "test_name": "Get Menu - Beverages",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.934019"
+    },
+    {
+      "test_name": "Menu beverages Count",
+      "success": true,
+      "details": "Found 4 items",
+      "timestamp": "2025-10-16T17:57:18.934733"
+    },
+    {
+      "test_name": "Get Full Menu",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:18.971071"
+    },
+    {
+      "test_name": "Menu Items Count",
+      "success": true,
+      "details": "Found 17 menu items",
+      "timestamp": "2025-10-16T17:57:18.971733"
+    },
+    {
+      "test_name": "Get Empty Cart",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.017857"
+    },
+    {
+      "test_name": "Add Item to Cart",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.054220"
+    },
+    {
+      "test_name": "Get Cart with Items",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.095828"
+    },
+    {
+      "test_name": "Cart Items Verification",
+      "success": true,
+      "details": "Cart has 1 items",
+      "timestamp": "2025-10-16T17:57:19.096570"
+    },
+    {
+      "test_name": "Update Cart Item Quantity",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.170772"
+    },
+    {
+      "test_name": "Remove Item from Cart",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.207374"
+    },
+    {
+      "test_name": "Clear Cart",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.244680"
+    },
+    {
+      "test_name": "Get Full Menu",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.282235"
+    },
+    {
+      "test_name": "Menu Items Count",
+      "success": true,
+      "details": "Found 17 menu items",
+      "timestamp": "2025-10-16T17:57:19.282880"
+    },
+    {
+      "test_name": "Add Item to Cart for Order",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.362822"
+    },
+    {
+      "test_name": "Create Order",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.444084"
+    },
+    {
+      "test_name": "Get All Orders",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.523331"
+    },
+    {
+      "test_name": "Get Specific Order",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.559357"
+    },
+    {
+      "test_name": "Update User Address",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.596549"
+    },
+    {
+      "test_name": "Get User for Duplicate Test",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2025-10-16T17:57:19.676150"
+    },
+    {
+      "test_name": "Registration with Existing Email",
+      "success": true,
+      "details": "Status: 400, Expected: 400",
+      "timestamp": "2025-10-16T17:57:19.726744"
+    },
+    {
+      "test_name": "Login with Invalid Credentials",
+      "success": true,
+      "details": "Status: 401, Expected: 401",
+      "timestamp": "2025-10-16T17:57:19.764792"
+    },
+    {
+      "test_name": "Access Cart without Authentication",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2025-10-16T17:57:19.844496"
+    }
+  ],
+  "timestamp": "2025-10-16T17:57:19.845454"
+}
